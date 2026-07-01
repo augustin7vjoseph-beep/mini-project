@@ -1,0 +1,10 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["package.json"],
+      "schema": {
+        "$schema": "http://json.schemastore.org/package.json"
+      }
+    }
+  ]
+}
